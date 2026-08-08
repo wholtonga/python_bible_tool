@@ -1,3 +1,6 @@
+import sys
+args = sys.argv
+
 OLD_TESTAMENT_BOOKS = [
     "Genesis","Exodus","Leviticus","Numbers","Deuteronomy","Joshua","Judges",
     "Ruth","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles",
@@ -14,6 +17,12 @@ NEW_TESTAMENT_BOOKS = [
     "Philemon","Hebrews","James","1 Peter","2 Peter","1 John","2 John",
     "3 John","Jude","Revelation"
 ]
+
+VERSION = "0.1"
+TIMESTAMP = "08 August 2026"
+
+def print_version_info():
+    print(f"\nPython Bible Tool v.{VERSION} - last update: {TIMESTAMP}")
 
 def get_num_of_ot_books():
     return len(OLD_TESTAMENT_BOOKS)
@@ -38,6 +47,10 @@ def print_greeting():
     print("Have a great day!\n")
 
 def main():
+    if len(args) > 1:
+        if args[1] == "--version":
+            print_version_info()
+            return
     print_greeting()
 
 main()
