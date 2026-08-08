@@ -7,3 +7,5 @@ Currently the Python Bible Tool tells you the number of books in the Old Testame
 
 ## DISCLAIMER 
 The tool currently assumes the traditional Protestant canon and will utilize the text of the King James Version to start with. I may add the World English Bible at some point.
+
+Bible text provided by [Project Gutenberg](www.gutenberg.org/ebooks/10)
