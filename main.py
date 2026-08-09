@@ -44,7 +44,12 @@ def print_greeting():
     print(f" * Did you know there were {num_ot_books} books in the Old Testament?")
     print(f" * And did you know that there were {num_nt_books} books in the New Testament?")
     print(f" * Together that is {num_all_books} books in the whole Bible!!\n")
+
     print("Have a great day!\n")
+
+def print_menu():
+    print("Select from the following options: \n")
+    print(" * Q) Quit Python Bible Tool")
 
 def main():
     if len(args) > 1:
@@ -52,6 +57,8 @@ def main():
             print_version_info()
             return
     print_greeting()
+    print_menu()
+
 
 main()
 
